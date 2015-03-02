@@ -12,3 +12,5 @@ I next took a different approach, and transformed all seasonal and annual climat
 Still, the results are promising! Here's a plot of residual correlations vs. correlation due to the environment for all species pairs:
 ![rplot](https://cloud.githubusercontent.com/assets/8228937/6451791/2d468e90-c0ee-11e4-8bd8-cd6e38b54b56.png)
 
+As a specific example, here's a plot of lodgepole pine's residual correlation with the other 9 species. Those of you more familiar with Sierra Nevada forests will have to tell me if this makes sense ecologically.
+![lodgepole](https://cloud.githubusercontent.com/assets/8228937/6451868/bf66964e-c0ee-11e4-86a9-2920bc5ee05c.png)
