@@ -10,3 +10,5 @@ I next took a different approach, and transformed all seasonal and annual climat
 150,000 iterations, saving 4,000 iterations per chain, this model is close to convergence- but not quite. Parameter estimates for the principle components seem to be fine, but estimates of the residual correlation are iffy (Gelman-Rubin diagnostic values ~1.1, with upper CI ~1.2. Solidly under 1.1 would make me more comfortable).
 
 Still, the results are promising! Here's a plot of residual correlations vs. correlation due to the environment for all species pairs:
+![rplot](https://cloud.githubusercontent.com/assets/8228937/6451791/2d468e90-c0ee-11e4-8bd8-cd6e38b54b56.png)
+
