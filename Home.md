@@ -1,5 +1,25 @@
 Welcome to the OSS2014Plants wiki! We will us this page as an open lab notebook to share progress updates and preliminary results with group members (and the world!)
 
+# 3/16/15 Update from Katie
+I now have 6 models that have converged: a null (intercept only) and climate model for each of the 3 plot size classes. I used the same set of tree species for all models. This consisted of the 12 most common trees across the entire study area. Some species are more prevalent in the data for a specific plot size, which I suspect is due to the fact that plot sizes are typically related to a specific study and might not be well-dispersed throughout the study area. It would be interesting to map all of our plots and color-code by plot size to get a sense of the distribution. For the models, I'm eliminating plots that don't have any of the target species in them. Here is a table of the species I am using and the # of plots that each is found in for the 3 size classes:
+
+|Tree Species	      |# plots 400|# plots 1000|# plots 7854|TOTAL|
+|:--------------------|-----------|-------------|-----------|-----|
+|Abies concolor	      |1027	  |83	        |435	    |1545 |
+|Pinus contorta	      |331	  |44	        |723	    |1098 |
+|Pinus jeffreyi	      |400	  |72	        |451	    |923  |
+|Calocedrus decurrens |589	  |103	        |227	    |919  |
+|Pinus ponderosa      |725	  |76	        |80	    |881  |
+|Abies magnifica      |738	  |22	        |25	    |785  |
+|Pinus lambertiana    |481	  |43	        |181	    |705  |
+|Pinus monticola      |221	  |24	        |350	    |595  |
+|Juniperus occidental.|119	  |43	        |187	    |349  |
+|Tsuga mertensia      |83	  |19	        |216	    |318  |
+|Pinus albicaulis     |28	  |17	        |198	    |243  |
+|Populus tremuloides  |46	  |42	        |75	    |163  |
+
+Typing that table was extremely time-consuming... hopefully I can find a better way to share tables on this platform.
+
 
 # 3/2/15 Update from Katie
 I've been exploring the plot and climate data that we now have. There are 3 different plot sizes that we have a large enough sample size for to run models. These are 7,854 m2, 1,000 m2, and 400.68 m2. So far I have been working with the largest plot size, for which we have an n of 1978. In terms of species, I am working with the 10 most common trees. We can add additional species and model complexity once everything seems to be working properly.
