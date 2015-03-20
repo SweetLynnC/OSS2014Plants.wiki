@@ -1,5 +1,25 @@
 Welcome to the OSS2014Plants wiki! We will us this page as an open lab notebook to share progress updates and preliminary results with group members (and the world!)
 
+# 3/20/15 Update from Katie
+Megan just finished the monumental task of cleaning up plot data, so I should be ready to go with that next week! In the mean time, I decided to re-run the climate-only models using a more realistic set of climate variables (as in not all 65 variables that were included in my original PCA transformations). I also found a cool tool for creating markdown tables (http://www.tablesgenerator.com/markdown_tables) and wanted to try it out, so here is a table of the new variable set I will be using:
+
+| Variable Code | Description                    |
+|:--------------|:-------------------------------|
+| MAT           | mean annual temperature        |
+| MWMT          | mean warmest month temperature |
+| MCMT          | mean coldest month temperature |
+| TD            | temperature differential       |
+| MAP           | mean annual precipitation      |
+| MSP           | mean summer precipitation      |
+| AHM           | annual heat-moisture index     |
+| SHM           | summer heat-moisture index     |
+| DD>5          | growing degree days            |
+| DD>18         | cooling degree days            |
+| PAS           | precipitation as snow          |
+| EMT           | extreme minimum temp           |
+| EXT           | extreme maximum temp           |
+| CMD           | climatic moisture deficit      |
+
 # 3/16/15 Update from Katie
 I now have 6 models that have converged: a null (intercept only) and climate model for each of the 3 plot size classes. I used the same set of tree species for all models. This consisted of the 12 most common trees across the entire study area. Some species are more prevalent in the data for a specific plot size, which I suspect is due to the fact that plot sizes are typically related to a specific study and might not be well-dispersed throughout the study area. It would be interesting to map all of our plots and color-code by plot size to get a sense of the distribution. For the models, I'm eliminating plots that don't have any of the target species in them. Here is a table of the species I am using and the # of plots that each is found in for the 3 size classes:
 
